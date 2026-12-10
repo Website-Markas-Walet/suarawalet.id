@@ -1,0 +1,74 @@
+{
+  "site": "https://suarawalet.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/beranda/",
+      "score": 87
+    },
+    {
+      "url": "/berita/",
+      "score": 87
+    },
+    {
+      "url": "/category/uncategorised/",
+      "score": 87
+    },
+    {
+      "url": "/durasi/",
+      "score": 90
+    },
+    {
+      "url": "/format/",
+      "score": 90
+    },
+    {
+      "url": "/frekuensi/",
+      "score": 90
+    },
+    {
+      "url": "/implementasi/",
+      "score": 85
+    },
+    {
+      "url": "/",
+      "score": 90
+    },
+    {
+      "url": "/kualitas/",
+      "score": 90
+    },
+    {
+      "url": "/lokasi/",
+      "score": 90
+    },
+    {
+      "url": "/musim/",
+      "score": 90
+    },
+    {
+      "url": "/produk/",
+      "score": 90
+    },
+    {
+      "url": "/suara-inap/",
+      "score": 90
+    },
+    {
+      "url": "/suara-panggil/",
+      "score": 85
+    },
+    {
+      "url": "/suara-tarik/",
+      "score": 90
+    },
+    {
+      "url": "/tentang/",
+      "score": 85
+    },
+    {
+      "url": "/waktu/",
+      "score": 90
+    }
+  ]
+}
